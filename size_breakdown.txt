@@ -1,0 +1,120 @@
+8.8G	2022hd_cb6_22m
+4.5G	inputs
+2.7G	downloads_2021
+2.5G	2022he_cb6_22m 2
+2.5G	2022he_cb6_22m
+2.4G	2022he_onroad_SMOKE-MOVES_inventory_19jun2025.zip
+1.0G	Unconfirmed 198991.crdownload
+842M	aermod_run_2021
+721M	outputs
+623M	2022he_nonpoint_inventory_25sep2025.zip
+411M	met_2021
+302M	LCH_03937_2022_RAOB.txt
+127M	tiger_shapefiles
+109M	baseline_v0
+ 57M	cems_2021
+ 42M	aermod_2021met_sensor_validation_compare.csv
+ 39M	pinn_data
+ 27M	benzene_edf_2019_2021 copy.csv
+ 27M	aermod_2021met_sensor_hourly_modeled.csv
+ 26M	met
+ 21M	aermod_kgls_2021_sensor_validation_compare.csv
+ 20M	aermet_run_kgls_2021
+ 19M	aermet_run_2021
+ 17M	loocv_outputs
+ 17M	aermet_run
+ 15M	speciation_ge_dat_2022he_24sep2025.zip
+ 15M	pinn_houston_2021
+ 14M	aermod_kgls_2021_sensor_hourly_modeled.csv
+ 14M	aermod_2021_sensor_validation_compare.csv
+ 13M	houston_pinn_curriculum_lowwind_physics_best.pth
+ 13M	houston_pinn_aermod_only_best.pth
+ 12M	aermod_khou_kgls_ensemble_2021_sensor_validation_compare.csv
+8.3M	aermap_run
+7.6M	pinn_houston_2021_aermod_only
+6.2M	KHOU_12918_2022.csv
+3.5M	aermod_source_code_24142
+2.5M	aermod_run
+2.0M	downloads_steers_2021
+1.7M	aermap.exe
+1.1M	aermap_source_code_24142
+644K	benchmark_outputs_curriculum_lowwind
+520K	alaska.los
+520K	alaska.las
+264K	__pycache__
+224K	hawaii.los
+224K	hawaii.las
+132K	conus.los
+132K	conus.las
+ 80K	Surrogate_specifications_2022v2_platform_US_Can_Mex.xlsx
+ 76K	progress.md
+ 56K	houston_pinn__adaptive.py
+ 40K	overview.md
+ 32K	stgeorge.los
+ 32K	stgeorge.las
+ 32K	loocv_emission_correction.py
+ 24K	benchmark_houston_pinn_curriculum_lowwind.py
+ 20K	troubleshooting.md
+ 20K	run_run1_srcgroup_diagnostic_2021.py
+ 20K	lessons.md
+ 20K	aermod_2021_sensor_validation_sensor_metrics.csv
+ 16K	validate_aermod_kgls_2021_sensors.py
+ 16K	validate_aermod_2021met_sensors.py
+ 16K	validate_aermod_2021_sensors.py
+ 16K	stlrnc.los
+ 16K	stlrnc.las
+ 16K	resolve_steers_rn_crosswalk.py
+ 16K	prvi.los
+ 16K	prvi.las
+ 16K	preprocess.py
+ 16K	build_run2_all_sources_2021.py
+ 16K	build_eer_2021_event_summary.py
+ 12K	roadmap.md
+ 12K	build_event_houremis_scenarios_2021.py
+ 12K	audit_workspace.py
+ 12K	attach_sensor_coordinates_2021.py
+8.0K	validate_event_augmented_aermod_2021.py
+8.0K	run_aermod_hour_2021.py
+8.0K	run_aermod_hour.py
+8.0K	qa_point_for_aermod_2021.py
+8.0K	match_edf_sampling_intervals_2021.py
+8.0K	generate_edf_aermod_scenarios_2021.py
+8.0K	frs_crosswalk_from_eis.py
+8.0K	facility_crosswalk.csv
+8.0K	extract_hgb_benzene_2021.py
+8.0K	extract_hgb_benzene.py
+8.0K	convert_raob_v2.py
+8.0K	convert_raob_2021.py
+8.0K	convert_raob.py
+8.0K	convert_khou.py
+8.0K	compare_khou_kgls_ensemble_2021.py
+8.0K	collect_edf_aermod_results_2021.py
+8.0K	build_run1_point_sources_2021.py
+8.0K	build_run1_point_sources.py
+8.0K	build_cems_hourly_profiles_2021.py
+8.0K	analyze_dow_freeport_and_eer_inventory_2021.py
+8.0K	aermod_2021met_sensor_validation_sensor_metrics.csv
+4.0K	top10_2021_benzene_emitters_for_cems.csv
+4.0K	stpaul.los
+4.0K	stpaul.las
+4.0K	run_edf_aermod_scenarios_2021.py
+4.0K	qa_point_for_aermod.py
+4.0K	khou_kgls_ensemble_metric_comparison_2021.csv
+4.0K	distance.py
+4.0K	check_suspicious_eer_candidate_rns_2021.py
+4.0K	build_steers_collection_targets_2021.py
+4.0K	build_run1_top20_isolation_2021.py
+4.0K	aermod_khou_kgls_ensemble_2021_sensor_validation_overall_metrics.csv
+4.0K	aermod_kgls_2021_sensor_validation_sensor_metrics.csv
+4.0K	aermod_kgls_2021_sensor_validation_run_status.csv
+4.0K	aermod_kgls_2021_sensor_validation_overall_metrics.csv
+4.0K	aermod_kgls_2021_sensor_validation_dropout_summary.csv
+4.0K	aermod_kgls_2021_sensor_validation_calm_analysis.csv
+4.0K	aermod_2021met_sensor_validation_run_status.csv
+4.0K	aermod_2021met_sensor_validation_overall_metrics.csv
+4.0K	aermod_2021met_sensor_validation_dropout_summary.csv
+4.0K	aermod_2021met_sensor_validation_calm_analysis.csv
+4.0K	aermod_2021_sensor_validation_overall_metrics.csv
+4.0K	aermod_2021_sensor_validation_calm_analysis.csv
+4.0K	aermap_readme.txt
+4.0K	ERRMSG.TMP

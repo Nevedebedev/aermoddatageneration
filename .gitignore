@@ -1,0 +1,81 @@
+# macOS / Python scratch
+.DS_Store
+__pycache__/
+.pytest_cache/
+.mplconfig/
+.pycache_tmp/
+*.pyc
+ERRMSG.TMP
+*.crdownload
+
+# Raw external inventory downloads and expanded EPA platform trees
+downloads_2021/
+downloads_steers_2021/
+inputs/
+2022hd_cb6_22m/
+2022he_cb6_22m/
+2022he_cb6_22m 2/
+*.zip
+
+# Large raw meteorology / shapefile inputs
+met/
+met_2021/
+tiger_shapefiles/
+KHOU_12918_2022.csv
+LCH_03937_2022_RAOB.txt
+benzene_edf_2019_2021 copy.csv
+
+# Generated AERMET/AERMOD work directories
+aermet_run/
+aermet_run_2021/
+aermet_run_kgls_2021/
+aermod_run/
+aermod_run_2021/
+aermap_run/
+
+# Vendor/source/binary model distributions; document exact versions instead.
+aermod_source_code_24142/
+aermap_source_code_24142/
+aermap.exe
+
+# Heavy derived data products
+outputs/*
+baseline_v0/
+loocv_outputs/
+benchmark_outputs_curriculum_lowwind/
+cems_2021/
+pinn_data/scenarios_houston_2021/
+pinn_data/scenarios_houston_2021_aermod_only/
+pinn_data/plots/
+pinn_houston_2021/
+pinn_houston_2021_aermod_only/
+
+# Model weights and binary data artifacts
+*.pth
+*.parquet
+*.npz
+*.npy
+
+# Large root-level generated validation/model CSVs
+aermod_*_compare.csv
+aermod_*_hourly_modeled.csv
+aermod_*_dropout_summary.csv
+
+# Keep small audit/crosswalk CSVs that are useful as provenance.
+!facility_crosswalk.csv
+!top10_2021_benzene_emitters_for_cems.csv
+!khou_kgls_ensemble_metric_comparison_2021.csv
+!aermod_2021_sensor_validation_overall_metrics.csv
+!aermod_2021_sensor_validation_sensor_metrics.csv
+!aermod_2021_sensor_validation_calm_analysis.csv
+!aermod_kgls_2021_sensor_validation_overall_metrics.csv
+!aermod_kgls_2021_sensor_validation_sensor_metrics.csv
+!aermod_kgls_2021_sensor_validation_calm_analysis.csv
+!aermod_khou_kgls_ensemble_2021_sensor_validation_overall_metrics.csv
+!outputs/
+!outputs/run1_top20_benzene_facilities_2021.csv
+!outputs/aermod_2021_sensor_validation_overall_metrics.csv
+!outputs/aermod_2021_sensor_validation_sensor_metrics.csv
+!outputs/aermod_2021_sensor_validation_calm_analysis.csv
+!pinn_data/scenario_row_counts.csv
+!pinn_data/scenario_row_counts_aermod_only.csv

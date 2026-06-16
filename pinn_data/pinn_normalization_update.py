@@ -1,0 +1,23 @@
+import torch
+
+# Paste these lines into ParametricADEPINN.__init__().
+self.register_buffer('t_min', torch.tensor(3600.000000))
+self.register_buffer('t_max', torch.tensor(3600.000000))
+self.register_buffer('x_min', torch.tensor(-22367.447266))
+self.register_buffer('x_max', torch.tensor(4075.692383))
+self.register_buffer('y_min', torch.tensor(-5390.576172))
+self.register_buffer('y_max', torch.tensor(11108.238281))
+self.register_buffer('cx_min', torch.tensor(-71320.593750))
+self.register_buffer('cx_max', torch.tensor(11012.147461))
+self.register_buffer('cy_min', torch.tensor(-77804.546875))
+self.register_buffer('cy_max', torch.tensor(12210.064453))
+self.register_buffer('d_min', torch.tensor(1.067308))
+self.register_buffer('d_max', torch.tensor(16.554581))
+self.register_buffer('Q_min', torch.tensor(0.002031))
+self.register_buffer('Q_max', torch.tensor(0.591200))
+self.register_buffer('u_min', torch.tensor(-10.519816))
+self.register_buffer('u_max', torch.tensor(9.109405))
+self.register_buffer('v_min', torch.tensor(-10.058468))
+self.register_buffer('v_max', torch.tensor(10.534276))
+self.register_buffer('kappa_min', torch.tensor(0.100000))
+self.register_buffer('kappa_max', torch.tensor(500.000000))

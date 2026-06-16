@@ -1,0 +1,2 @@
+model_config,returncode,elapsed_seconds,input_file,output_file,postfile,run_action
+run2_kgls,0,371.7751851081848,aermod_run_2021/aermod_run2_all_edf_sensors_kgls_2021.inp,aermod_run_2021/aermod_run2_all_edf_sensors_kgls_2021.out,aermod_run_2021/run2_all_edf_sensors_hourly_kgls_2021.post,ran_aermod

@@ -1,0 +1,11 @@
+facility_id,facility_name,annual_benzene_tons,source_count,source_tables
+4835311,GALVESTON BAY REFINERY,15.6616,125,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+4941411,CHANNELVIEW PLANT,15.292499999999999,19,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+5632711,DOW TEXAS OPERATIONS FREEPORT,13.2119,22,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+4058611,DEER PARK TERMINAL,10.3623,13,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+6422011,DEER PARK TERMINAL,9.3622,22,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+4924411,BAYTOWN REFINERY,9.3484,200,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+6671511,LBC HOUSTON BAYPORT TERMINAL,7.8743,13,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+4168511,DEER PARK CHEMICALS,7.8664,152,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+4055911,DEER PARK FACILITY,7.135,1,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv
+3930711,TEXAS CITY CHEMICAL PLANT,6.8786000000000005,26,point_nonegu_benzene_HGB_2021_AERMOD_point_ready.csv

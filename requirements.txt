@@ -1,0 +1,11 @@
+pandas
+numpy
+pyarrow
+scipy
+pyproj
+geopandas
+shapely
+matplotlib
+beautifulsoup4
+lxml
+torch
