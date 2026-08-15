@@ -1,0 +1,6 @@
+scenario_id,srcgroup,datetime,post_file,rows,receptor_count,columns,uses_edf_observations,phi_min,phi_max,phi_mean
+FAC018_20210101_hr12,FAC018,2021-01-01 11:00:00,facility_z_h0_FAC018_20210101_hr12.post,23185,23185,"t,x,y,z,cx,cy,h0,d,Q,u,v,kappa,phi",False,0.0,342.80376,0.021015098555100278
+FAC018_20210102_hr20,FAC018,2021-01-02 19:00:00,facility_z_h0_FAC018_20210102_hr20.post,23185,23185,"t,x,y,z,cx,cy,h0,d,Q,u,v,kappa,phi",False,0.0,155.37151,0.022634069010135864
+FAC018_20210104_hr02,FAC018,2021-01-04 01:00:00,facility_z_h0_FAC018_20210104_hr02.post,23185,23185,"t,x,y,z,cx,cy,h0,d,Q,u,v,kappa,phi",False,0.0,338.65047,0.027909331032995466
+FAC018_20210104_hr11,FAC018,2021-01-04 10:00:00,facility_z_h0_FAC018_20210104_hr11.post,23185,23185,"t,x,y,z,cx,cy,h0,d,Q,u,v,kappa,phi",False,0.0,11.22164,0.005739458701746819
+FAC018_20210105_hr09,FAC018,2021-01-05 08:00:00,facility_z_h0_FAC018_20210105_hr09.post,23185,23185,"t,x,y,z,cx,cy,h0,d,Q,u,v,kappa,phi",False,0.0,372.72034,0.02152506577528574
